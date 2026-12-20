@@ -1,6 +1,6 @@
-P2 - Class Book, array of 5 objects
-Steps: 1) class Book with 3 variables 2) array of 5 books 3) read in a loop 4) print in a loop.
-File: BookDemo.java
+//P2 - Class Book, array of 5 objects
+//Steps: 1) class Book with 3 variables 2) array of 5 books 3) read in a loop 4) print in a loop.
+//File: BookDemo.java
 import java.util.*;
 
 class Book {
